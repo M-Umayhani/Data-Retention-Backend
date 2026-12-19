@@ -1,12 +1,19 @@
 {
-  "name": "backend",
+  "name": "data-retention-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Data Retention and Archival Policy Management System: REST API with JWT, roles, retention policies and automatic archiving",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "keywords": [],
+  "keywords": [
+    "data-retention",
+    "archival",
+    "policy",
+    "express",
+    "mongodb",
+    "jwt"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
@@ -16,6 +23,7 @@
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
-    "mongoose": "^9.13.2"
+    "mongoose": "^9.13.2",
+    "swagger-ui-express": "^5.0.1"
   }
 }

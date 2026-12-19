@@ -50,6 +50,13 @@ An ADMIN account can only be created by sending the correct `adminSecret` (store
 
 All endpoints return JSON. Protected endpoints need the header `Authorization: Bearer <token>`.
 
+### System
+
+| Method | Endpoint | Access | Notes |
+|---|---|---|---|
+| GET | `/` | Public | Health check |
+| GET | `/api-docs` | Public | Swagger UI (interactive API documentation) |
+
 ### Auth
 
 | Method | Endpoint | Access | Body |
@@ -185,6 +192,7 @@ If the database connection fails, add your IP address under **Atlas > Network Ac
 | | URL |
 |---|---|
 | Backend (live API) | https://data-retention-backend-1.onrender.com |
+| API documentation (Swagger) | https://data-retention-backend-1.onrender.com/api-docs |
 | Repository | https://github.com/M-Umayhani/Data-Retention-Backend |
 
 ## 10. Quick Test (Postman)
