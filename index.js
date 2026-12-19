@@ -6,6 +6,8 @@ const authRoutes = require('./routes/authRoutes');
 const policyRoutes = require('./routes/policyRoutes');
 const recordRoutes = require('./routes/recordRoutes');
 const reportRoutes = require('./routes/reportRoutes');
+const swaggerUi = require('swagger-ui-express');
+const swaggerSpec = require('./config/swagger.json');
 const { startArchiveJob } = require('./services/archiveService');
 const { notFound, errorHandler } = require('./middleware/errorMiddleware');
 
@@ -15,6 +17,8 @@ app.use(cors(process.env.FRONTEND_URL ? { origin: process.env.FRONTEND_URL } : u
 app.use(express.json());
 
 app.get('/', (req, res) => res.send('Data Retention API is running'));
+// Interactive API documentation (Swagger UI)
+app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 app.use('/api/auth', authRoutes);
 app.use('/api/policies', policyRoutes);
 app.use('/api/records', recordRoutes);
